@@ -1,0 +1,7 @@
+{
+  "name": "Project Nimra: Classified",
+  "description": "Top-secret birthday clearance for Nimra Chachi. Features biometric-style security and interactive celebration modules.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
